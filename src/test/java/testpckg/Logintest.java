@@ -11,5 +11,5 @@ public class Logintest extends Base {
 	{
 		loginobj.loginmethod("student", "Password123");
 	}
-
+	
 }
